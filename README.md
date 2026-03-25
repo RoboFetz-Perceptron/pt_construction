@@ -1,4 +1,4 @@
-# Perceptron Hardware
+# Perceptron Construction
 
 This repo contains the Perceptron FreeCAD assembly and all respective parts.
 
